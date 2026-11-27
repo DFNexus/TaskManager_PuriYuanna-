@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#011321"/>
+  <!-- House roof & body in brand teal (#22bcb4) -->
+  <path d="M12 31L32 14L52 31" fill="none" stroke="#22bcb4" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 29V49C18 50.6569 19.3431 52 21 52H43C44.6569 52 46 50.6569 46 49V29" fill="none" stroke="#22bcb4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Task checkmark inside house in brand warm cream (#ffeacd) -->
+  <path d="M25.5 39L30.5 44L40 33.5" fill="none" stroke="#ffeacd" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

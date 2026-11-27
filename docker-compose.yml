@@ -40,7 +40,7 @@ services:
     environment:
       POSTGRES_DB: ghtm_db
       POSTGRES_USER: ghtm_user
-      POSTGRES_PASSWORD: secretpassword
+      POSTGRES_PASSWORD: DFNexus05
     ports:
       - "5432:5432"
     volumes:

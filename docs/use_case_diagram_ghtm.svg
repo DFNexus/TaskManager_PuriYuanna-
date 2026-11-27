@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 1110" width="2920" height="2220" font-family="'DejaVu Sans', 'Liberation Sans', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="sysHdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#011321"/>
+      <stop offset="100%" stop-color="#0f2942"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <filter id="ovalShadow" x="-8%" y="-12%" width="116%" height="128%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+    <!-- Open UML Dashed Arrowhead -->
+    <marker id="umlArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 10 6 L 1 11" fill="none" stroke="#334155" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect width="1460" height="1110" fill="url(#bgGrad)"/>
+  <rect x="16" y="16" width="1428" height="1078" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" filter="url(#shadow)"/>
+
+  <!-- Main Title (Large & Bold for Google Docs) -->
+  <text x="730" y="64" text-anchor="middle" font-size="27.5" font-weight="bold" fill="#0f172a">USE CASE DIAGRAM SISTEM MANAJEMEN TUGAS OPERASIONAL GUEST HOUSE</text>
+  <line x1="48" y1="84" x2="1412" y2="84" stroke="#e2e8f0" stroke-width="1.8"/>
+
+  <!-- ================= SYSTEM BOUNDARY FILL ================= -->
+  <rect x="262" y="102" width="940" height="926" rx="16" fill="#f8fafc"/>
+  <path d="M 262 118 Q 262 102 278 102 L 1186 102 Q 1202 102 1202 118 L 1202 150 L 262 150 Z" fill="url(#sysHdr)"/>
+  <text x="732" y="133" text-anchor="middle" font-size="19.5" font-weight="bold" fill="#ffffff">Sistem Manajemen Tugas Operasional Guest House (GHTM)</text>
+
+  <!-- Subtle Horizontal Section Dividers inside Boundary -->
+  <line x1="286" y1="636" x2="1178" y2="636" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6,6"/>
+  <line x1="286" y1="836" x2="1178" y2="836" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6,6"/>
+
+  <!-- ================= ASSOCIATION LINES ================= -->
+  <path d="M 132,220 L 178,220" fill="none" stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,200 L 178,774" fill="none" stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,200 L 390,200" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,200 L 390,200" fill="none" stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,294 L 390,294" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,294 L 390,294" fill="none" stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,400 L 390,400" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,400 L 390,400" fill="none" stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,534 L 390,534" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,534 L 390,534" fill="none" stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,678 L 575,678" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,678 L 575,678" fill="none" stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,774 L 575,774" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178,774 L 575,774" fill="none" stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 132,475 L 204,475" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 132,475 L 204,475" fill="none" stroke="#0284c7" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 204,316 L 204,788" fill="none" stroke="#0284c7" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 204,316 L 390,316" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 204,316 L 390,316" fill="none" stroke="#0284c7" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 204,415 L 390,415" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 204,415 L 390,415" fill="none" stroke="#0284c7" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 204,549 L 390,549" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 204,549 L 390,549" fill="none" stroke="#0284c7" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 204,692 L 570,692" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 204,692 L 570,692" fill="none" stroke="#0284c7" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 204,788 L 570,788" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 204,788 L 570,788" fill="none" stroke="#0284c7" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 132,730 L 230,730" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 132,730 L 230,730" fill="none" stroke="#d97706" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 230,430 L 230,802" fill="none" stroke="#d97706" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 230,430 L 390,430" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 230,430 L 390,430" fill="none" stroke="#d97706" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 230,564 L 390,564" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 230,564 L 390,564" fill="none" stroke="#d97706" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 230,706 L 575,706" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 230,706 L 575,706" fill="none" stroke="#d97706" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 230,802 L 575,802" fill="none" stroke="#ffffff" stroke-width="6.199999999999999" stroke-linejoin="round" stroke-linecap="round"/><path d="M 230,802 L 575,802" fill="none" stroke="#d97706" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1326,835 L 1254,835" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1254,692 L 1254,972" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1254,692 L 895,692" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1254,788 L 895,788" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1254,882 L 1095,882" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1254,972 L 1095,972" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="178" cy="220" r="4.2" fill="#1e293b"/>
+  <circle cx="204" cy="475" r="4.2" fill="#0284c7"/>
+  <circle cx="230" cy="730" r="4.2" fill="#d97706"/>
+  <circle cx="1254" cy="835" r="4.2" fill="#0d9488"/>
+  <circle cx="178" cy="200" r="4.2" fill="#1e293b"/>
+  <circle cx="178" cy="294" r="4.2" fill="#1e293b"/>
+  <circle cx="178" cy="400" r="4.2" fill="#1e293b"/>
+  <circle cx="178" cy="534" r="4.2" fill="#1e293b"/>
+  <circle cx="178" cy="678" r="4.2" fill="#1e293b"/>
+  <circle cx="178" cy="774" r="4.2" fill="#1e293b"/>
+  <circle cx="204" cy="316" r="4.2" fill="#0284c7"/>
+  <circle cx="204" cy="415" r="4.2" fill="#0284c7"/>
+  <circle cx="204" cy="549" r="4.2" fill="#0284c7"/>
+  <circle cx="204" cy="692" r="4.2" fill="#0284c7"/>
+  <circle cx="204" cy="788" r="4.2" fill="#0284c7"/>
+  <circle cx="230" cy="430" r="4.2" fill="#d97706"/>
+  <circle cx="230" cy="564" r="4.2" fill="#d97706"/>
+  <circle cx="230" cy="706" r="4.2" fill="#d97706"/>
+  <circle cx="230" cy="802" r="4.2" fill="#d97706"/>
+  <circle cx="1254" cy="692" r="4.2" fill="#0d9488"/>
+  <circle cx="1254" cy="788" r="4.2" fill="#0d9488"/>
+  <circle cx="1254" cy="882" r="4.2" fill="#0d9488"/>
+  <circle cx="1254" cy="972" r="4.2" fill="#0d9488"/>
+
+  <!-- Crisp Unbroken System Boundary Border -->
+  <rect x="262" y="102" width="940" height="926" rx="16" fill="none" stroke="#94a3b8" stroke-width="2.6"/>
+
+  <!-- ================= <<include>> & <<extend>> DASHED RELATIONSHIPS ================= -->
+  <!-- UC1e <<extend>> -> UC1 -->
+  <line x1="832" y1="200" x2="704" y2="200" stroke="#334155" stroke-width="2.4" stroke-dasharray="7,5" marker-end="url(#umlArrow)"/>
+  <rect x="716" y="172" width="104" height="22" rx="4" fill="#f8fafc"/>
+  <text x="768" y="188" text-anchor="middle" font-size="14" font-style="italic" font-weight="bold" fill="#334155">&lt;&lt;extend&gt;&gt;</text>
+
+  <!-- UC3 <<include>> -> UC3i -->
+  <line x1="696" y1="415" x2="826" y2="415" stroke="#334155" stroke-width="2.4" stroke-dasharray="7,5" marker-end="url(#umlArrow)"/>
+  <rect x="708" y="387" width="106" height="22" rx="4" fill="#f8fafc"/>
+  <text x="761" y="403" text-anchor="middle" font-size="14" font-style="italic" font-weight="bold" fill="#334155">&lt;&lt;include&gt;&gt;</text>
+
+  <!-- UC4e1 <<extend>> -> UC4 -->
+  <path d="M 832,506 L 774,506 L 696,538" fill="none" stroke="#334155" stroke-width="2.4" stroke-dasharray="7,5" marker-end="url(#umlArrow)"/>
+  <rect x="714" y="479" width="102" height="22" rx="4" fill="#f8fafc"/>
+  <text x="765" y="495" text-anchor="middle" font-size="14" font-style="italic" font-weight="bold" fill="#334155">&lt;&lt;extend&gt;&gt;</text>
+
+  <!-- UC4e2 <<extend>> -> UC4 -->
+  <path d="M 832,592 L 774,592 L 696,560" fill="none" stroke="#334155" stroke-width="2.4" stroke-dasharray="7,5" marker-end="url(#umlArrow)"/>
+  <rect x="714" y="596" width="102" height="22" rx="4" fill="#f8fafc"/>
+  <text x="765" y="612" text-anchor="middle" font-size="14" font-style="italic" font-weight="bold" fill="#334155">&lt;&lt;extend&gt;&gt;</text>
+
+  <!-- UC7e <<extend>> -> UC7 -->
+  <line x1="676" y1="884" x2="796" y2="884" stroke="#334155" stroke-width="2.4" stroke-dasharray="7,5" marker-end="url(#umlArrow)"/>
+  <rect x="684" y="856" width="104" height="22" rx="4" fill="#f8fafc"/>
+  <text x="736" y="872" text-anchor="middle" font-size="14" font-style="italic" font-weight="bold" fill="#334155">&lt;&lt;extend&gt;&gt;</text>
+
+  <!-- ================= USE CASE OVALS (ENLARGED TEXT) ================= -->
+  <!-- Row 1: Admin Only -->
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="510" cy="200" rx="186" ry="39" fill="#ffffff" stroke="#1e293b" stroke-width="2.8"/>
+    
+    <text x="510" y="195" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Kelola Akun Staf</text>
+    <text x="510" y="217" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">&amp; Whitelist Hak Akses</text>
+  </g>
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="994" cy="200" rx="162" ry="35" fill="#f1f5f9" stroke="#475569" stroke-width="2.8"/>
+    
+    <text x="994" y="195" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Reset Registrasi</text>
+    <text x="994" y="217" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">Akun Staf</text>
+  </g>
+
+  <!-- Row 2: Admin & Manager -->
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="510" cy="305" rx="186" ry="39" fill="#ffffff" stroke="#0284c7" stroke-width="2.8"/>
+    
+    <text x="510" y="300" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Kelola Unit Properti</text>
+    <text x="510" y="322" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">(Guest House &amp; Kost)</text>
+  </g>
+
+  <!-- Row 3: Admin, Manager, SPV -->
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="510" cy="415" rx="186" ry="39" fill="#ffffff" stroke="#0f766e" stroke-width="2.8"/>
+    
+    <text x="510" y="410" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Kelola Tugas &amp;</text>
+    <text x="510" y="432" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">Deskripsi Checklist</text>
+  </g>
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="994" cy="415" rx="162" ry="35" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.8"/>
+    
+    <text x="994" y="410" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Tugaskan Staf</text>
+    <text x="994" y="432" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">(Assign Task)</text>
+  </g>
+
+  <!-- Row 4: Admin, Manager, SPV -->
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="510" cy="549" rx="186" ry="39" fill="#ffffff" stroke="#d97706" stroke-width="2.8"/>
+    
+    <text x="510" y="544" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Review &amp; Inspeksi</text>
+    <text x="510" y="566" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">Laporan Tugas</text>
+  </g>
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="994" cy="506" rx="162" ry="33" fill="#f0fdf4" stroke="#15803d" stroke-width="2.8"/>
+    
+    <text x="994" y="501" text-anchor="middle" font-size="17" font-weight="bold" fill="#166534">Setujui Laporan</text>
+    <text x="994" y="523" text-anchor="middle" font-size="15.5" font-weight="600" fill="#166534">(Approve)</text>
+  </g>
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="994" cy="592" rx="162" ry="33" fill="#fef2f2" stroke="#dc2626" stroke-width="2.8"/>
+    
+    <text x="994" y="587" text-anchor="middle" font-size="17" font-weight="bold" fill="#991b1b">Minta Revisi</text>
+    <text x="994" y="609" text-anchor="middle" font-size="15.5" font-weight="600" fill="#991b1b">(Reject)</text>
+  </g>
+
+  <!-- Row 5 & 6: Shared by All 4 Actors -->
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="732" cy="692" rx="210" ry="37" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.8"/>
+    
+    <text x="732" y="687" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Autentikasi</text>
+    <text x="732" y="709" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">(Login, Sign Up &amp; Logout)</text>
+  </g>
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="732" cy="788" rx="210" ry="37" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.8"/>
+    
+    <text x="732" y="783" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Lihat Dashboard</text>
+    <text x="732" y="805" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">&amp; Notifikasi</text>
+  </g>
+
+  <!-- Row 7 & 8: Staff Only -->
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="982" cy="884" rx="182" ry="38" fill="#ffffff" stroke="#0d9488" stroke-width="2.8"/>
+    
+    <text x="982" y="879" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Kerjakan Tugas &amp;</text>
+    <text x="982" y="901" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">Centang Checklist</text>
+  </g>
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="494" cy="884" rx="182" ry="35" fill="#f0fdfa" stroke="#0d9488" stroke-width="2.8"/>
+    
+    <text x="494" y="879" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Unggah Foto Bukti</text>
+    <text x="494" y="901" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">&amp; Catatan Item</text>
+  </g>
+  
+  <g filter="url(#ovalShadow)">
+    <ellipse cx="982" cy="974" rx="182" ry="36" fill="#ffffff" stroke="#0d9488" stroke-width="2.8"/>
+    
+    <text x="982" y="969" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Kirim Laporan /</text>
+    <text x="982" y="991" text-anchor="middle" font-size="15.5" font-weight="600" fill="#0f172a">Kirim Ulang Revisi</text>
+  </g>
+
+  <!-- ================= ACTORS ================= -->
+  
+  <g>
+    <circle cx="92" cy="200" r="18" fill="#ffffff" stroke="#1e293b" stroke-width="3.8"/>
+    <line x1="92" y1="218" x2="92" y2="249" stroke="#1e293b" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="67" y1="229" x2="117" y2="229" stroke="#1e293b" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="92" y1="249" x2="73" y2="271" stroke="#1e293b" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="92" y1="249" x2="111" y2="271" stroke="#1e293b" stroke-width="3.8" stroke-linecap="round"/>
+    <text x="92" y="292" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e293b">Admin</text>
+    <text x="92" y="310" text-anchor="middle" font-size="14.5" font-weight="600" fill="#475569">(Super Admin)</text>
+  </g>
+  
+  <g>
+    <circle cx="92" cy="455" r="18" fill="#ffffff" stroke="#0284c7" stroke-width="3.8"/>
+    <line x1="92" y1="473" x2="92" y2="504" stroke="#0284c7" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="67" y1="484" x2="117" y2="484" stroke="#0284c7" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="92" y1="504" x2="73" y2="526" stroke="#0284c7" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="92" y1="504" x2="111" y2="526" stroke="#0284c7" stroke-width="3.8" stroke-linecap="round"/>
+    <text x="92" y="547" text-anchor="middle" font-size="19" font-weight="bold" fill="#0284c7">Manager</text>
+    <text x="92" y="565" text-anchor="middle" font-size="14.5" font-weight="600" fill="#475569">(Pengelola)</text>
+  </g>
+  
+  <g>
+    <circle cx="92" cy="710" r="18" fill="#ffffff" stroke="#d97706" stroke-width="3.8"/>
+    <line x1="92" y1="728" x2="92" y2="759" stroke="#d97706" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="67" y1="739" x2="117" y2="739" stroke="#d97706" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="92" y1="759" x2="73" y2="781" stroke="#d97706" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="92" y1="759" x2="111" y2="781" stroke="#d97706" stroke-width="3.8" stroke-linecap="round"/>
+    <text x="92" y="802" text-anchor="middle" font-size="19" font-weight="bold" fill="#d97706">Supervisor</text>
+    <text x="92" y="820" text-anchor="middle" font-size="14.5" font-weight="600" fill="#475569">(SPV)</text>
+  </g>
+  
+  <g>
+    <circle cx="1366" cy="815" r="18" fill="#ffffff" stroke="#0d9488" stroke-width="3.8"/>
+    <line x1="1366" y1="833" x2="1366" y2="864" stroke="#0d9488" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="1341" y1="844" x2="1391" y2="844" stroke="#0d9488" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="1366" y1="864" x2="1347" y2="886" stroke="#0d9488" stroke-width="3.8" stroke-linecap="round"/>
+    <line x1="1366" y1="864" x2="1385" y2="886" stroke="#0d9488" stroke-width="3.8" stroke-linecap="round"/>
+    <text x="1366" y="907" text-anchor="middle" font-size="19" font-weight="bold" fill="#0d9488">Staff</text>
+    <text x="1366" y="925" text-anchor="middle" font-size="14.5" font-weight="600" fill="#475569">(Operasional)</text>
+  </g>
+
+  <!-- ================= COMPACT UML LEGEND (ENLARGED TEXT) ================= -->
+  <g transform="translate(185, 1042)">
+    <rect width="1090" height="40" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <circle cx="28" cy="20" r="6.5" fill="#1e293b"/><text x="42" y="25" font-size="14.5" font-weight="bold" fill="#1e293b">Admin</text>
+    <circle cx="122" cy="20" r="6.5" fill="#0284c7"/><text x="136" y="25" font-size="14.5" font-weight="bold" fill="#0284c7">Manager</text>
+    <circle cx="238" cy="20" r="6.5" fill="#d97706"/><text x="252" y="25" font-size="14.5" font-weight="bold" fill="#d97706">Supervisor (SPV)</text>
+    <circle cx="418" cy="20" r="6.5" fill="#0d9488"/><text x="432" y="25" font-size="14.5" font-weight="bold" fill="#0d9488">Staff</text>
+
+    <line x1="504" y1="8" x2="504" y2="32" stroke="#cbd5e1" stroke-width="1.5"/>
+
+    <line x1="524" y1="20" x2="570" y2="20" stroke="#334155" stroke-width="2.8"/>
+    <text x="580" y="25" font-size="14" font-weight="600" fill="#334155">Asosiasi</text>
+
+    <line x1="668" y1="20" x2="718" y2="20" stroke="#334155" stroke-width="2.4" stroke-dasharray="6,4" marker-end="url(#umlArrow)"/>
+    <text x="728" y="25" font-size="14" font-style="italic" font-weight="600" fill="#334155">&lt;&lt;include&gt;&gt; (Wajib)</text>
+
+    <line x1="894" y1="20" x2="944" y2="20" stroke="#334155" stroke-width="2.4" stroke-dasharray="6,4" marker-end="url(#umlArrow)"/>
+    <text x="954" y="25" font-size="14" font-style="italic" font-weight="600" fill="#334155">&lt;&lt;extend&gt;&gt; (Opsional)</text>
+  </g>
+</svg>
